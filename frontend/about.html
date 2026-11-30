@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | AI Resume Analyzer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <div class="header-top">
+        <h1>About</h1>
+        <a class="back-link" href="index.html">Home</a>
+      </div>
+      <p>What Resume Analyzer is and how it works.</p>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <main class="doc-card">
+
+      <h2>What is Resume Analyzer?</h2>
+      <p>Resume Analyzer is a free tool that compares your resume with a job description and tells you how well they match. It points out weak lines, suggests better wording, flags lines that sit in the wrong place, and lists keywords from the job description that your resume is missing.</p>
+
+      <h2>How it works</h2>
+      <ol>
+        <li><strong>Paste</strong> your resume text and the job description you are targeting.</li>
+        <li><strong>Analyze.</strong> Your text is sent securely to our server, which asks an AI model to review it.</li>
+        <li><strong>Review</strong> the match score, rewrites, line order tips and missing keywords.</li>
+        <li><strong>Save</strong> the result as JSON, TXT or PDF to keep it or compare it later.</li>
+      </ol>
+
+      <h2>What you get</h2>
+      <ul>
+        <li>An overall match score with a breakdown for skills, impact and clarity, and structure.</li>
+        <li>Weak or negative lines with an improved rewrite for each.</li>
+        <li>Suggestions on where lines should be placed in your resume.</li>
+        <li>Missing keywords taken from the job description.</li>
+        <li>A downloadable report that also includes the resume and job description you used.</li>
+      </ul>
+
+      <h2>Behind the scenes</h2>
+      <p>The website is built with plain HTML, CSS and JavaScript. It talks to a small Node.js backend hosted on Render, and that backend uses OpenRouter.ai to run the AI analysis. The backend code is public on GitHub, so anyone can see how requests are handled.</p>
+
+      <h2>Who made it</h2>
+      <p>Resume Analyzer was created by Aditya Singh, a college student, as a project to help people write sharper resumes for the jobs they actually want.</p>
+
+      <p class="doc-note">Results are AI-generated guidance. Please read the <a href="disclaimer.html">Disclaimer</a> and the <a href="privacy.html">Privacy Policy</a> before you use the tool.</p>
+
+    </main>
+
+    <p class="doc-foot">&copy; 2026 Aditya Singh. All rights reserved.</p>
+  </div>
+</body>
+</html>
